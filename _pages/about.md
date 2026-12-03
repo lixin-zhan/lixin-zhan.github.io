@@ -25,10 +25,7 @@ Lixin Zhan obtained the M.S. degree in computer technology from Nanchang Univers
 # 🔥 News
 
 - *2026.10*: &nbsp;🎉🎉 入选 2026年中国科协青年科技人才培育工程博士生专项计划
-- *2026.08*: &nbsp;🎉🎉 One paper is accepted by PR! Congrats to Tianjian!
-- *2026.08*: &nbsp;🎉🎉 One paper is accepted by TNNLS! Congrats to Tianjian!
 - *2026.08*: &nbsp;🎉🎉 One paper is accepted by FCS!
-- *2026.07*: &nbsp;🎉🎉 One paper is accepted by NN! Congrats to Tianjian!
 - *2026.06*: &nbsp;🎉🎉 One paper is accepted by ESWA! Congrats to Ruiqi!
 - *2026.06*: &nbsp;🎉🎉 One paper is accepted by Computer Science and selected as the cover article! Congrats to Wenjie! 
 - *2026.05*: &nbsp;🎉🎉 One paper is accepted by ICML! Congrats to Xinpeng! 
