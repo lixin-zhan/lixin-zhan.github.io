@@ -19,7 +19,7 @@ redirect_from:
 
 
 # About Me 
-Lixin Zhan obtained the M.S. degree in computer technology from Nanchang University in 2024, advised by [**Weidong Min**](https://baike.baidu.com/item/%E9%97%B5%E5%8D%AB%E4%B8%9C/58072093) and [**Wei Li**](https://teacher.ncu.edu.cn/publish/092744/). He is currently pursuing a Ph.D. degree at the National University of Defense Technology, advised by **Jie Jiang** and **Yingmei Wei**. Now, he is a research intern at VUG@SMU in Singapore, advised by [**Shengfeng He**](https://shengfenghe.github.io/index). His research interests include 3D computer vision and deep learning. In the last few years, he has published over 20 papers in leading machine learning conferences and journals, including ICML, AAAI, IEEE TCSVT, IEEE TNNLS, IEEE TGRS, PR and IEEE TITS. He was a reviewer for leading journals and conferences, e.g., ICML, NeurIPS, AAAI, IEEE TCSVT, IEEE TII, and ICME.
+Lixin Zhan obtained the M.S. degree in computer technology from Nanchang University in 2024, advised by [**Weidong Min**](https://baike.baidu.com/item/%E9%97%B5%E5%8D%AB%E4%B8%9C/58072093) and [**Wei Li**](https://teacher.ncu.edu.cn/publish/092744/). He is currently pursuing a Ph.D. degree at the National University of Defense Technology, advised by **Jie Jiang** and **Yingmei Wei**. Now, he is a research intern at VUG@SMU in Singapore, advised by [**Shengfeng He**](https://shengfenghe.github.io/index). His research interests include 3D computer vision and deep learning. In the last few years, he has published over 20 papers in leading machine learning conferences and journals, including ICML, AAAI, IEEE TCSVT, IEEE TGRS, and IEEE TITS. He was a reviewer for leading journals and conferences, e.g., CVPR, ICML, NeurIPS, AAAI, IEEE TCSVT, IEEE TII, and ICME.
 
 
 # 🔥 News
@@ -56,10 +56,10 @@ Please find my full paper list at my [**Google Scholar**](https://scholar.google
  **Lixin Zhan**, Jie Jiang, Tianjian Zhou, Yukun Du, Yan Zheng, and Xuehu Duan. *The Fortieth AAAI Conference on Artificial Intelligence (AAAI)*, 2026.
 
 * **[TCSVT] BGC-Net: Bilateral Graph Convolutional Network for Weak-supervised Semantic Segmentation of Large-scale Point Clouds**<br>
-  **Lixin Zhan**, Yukun Du, Jie Jiang, Yingmei Wei, Tianjian Zhou, and Ziyuan Yang. *IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)*, 2025.
+  **Lixin Zhan**, Yukun Du, Jie Jiang, et al. *IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)*, 2025.
 
 * **[TGRS] QPCR: Weakly-supervised Semantic Segmentation of Large-scale Point Cloud via Gradual Query Points Component Reasoning**<br>
- **Lixin Zhan**, Wei Li, Jie Jiang, Tianjian Zhou, Chenglu Wen, and Cheng Wang. *IEEE Transactions on Geoscience and Remote Sensing (TGRS)*, 2024.
+ **Lixin Zhan**, Wei Li, Jie Jiang, et al. *IEEE Transactions on Geoscience and Remote Sensing (TGRS)*, 2024.
 
 * **[KBS] LFE-PointMamba: Point Cloud Learning via Local Feature Enhancement and State Space Model**<br>
   Bowen Zhou, **Lixin Zhan**\#, and Jie Jiang. *Knowledge-Based Systems (KBS)*, 2025.
@@ -68,7 +68,7 @@ Please find my full paper list at my [**Google Scholar**](https://scholar.google
   **Lixin Zhan**, Wei Li, and Weidong Min. *International Journal of Applied Earth Observation and Geoinformation (JAG)*, 2023.
 
 * **[GRSL] Semantic Segmentation of Point Cloud With Novel Neural Radiation Field Convolution**<br>
-  Wei Li, **Lixin Zhan**\#, Weidong Min, Yi Zou, Zheng Huang, and Chenglu Wen. *IEEE Geoscience and Remote Sensing Letters*, 2023.
+  Wei Li, **Lixin Zhan**\#, Weidong Min, et al. *IEEE Geoscience and Remote Sensing Letters*, 2023.
 
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
