@@ -47,6 +47,9 @@ Please find my full paper list at my [**Google Scholar**](https://scholar.google
 
 ## 3D Computer Vision
 
+* **[ICLR 2027] Factorized Probabilistic Inference for Multimodal Few-Shot Point Cloud Segmentation**<br>
+  **Lixin Zhan**, Jiang Jie, Dong Wang, Xinpeng Zhao, Zheng Li, and Shengfeng He *International Conference on Learning Representations (ICLR)*, 2027.
+
 * **[ICML2026] Rh-3DGS: Robust Open-Vocabulary Scene Understanding via Riemannian Huber Distillation and Manifold-Aware Sampling**<br>
   Xinpeng Zhao, Jiang Jie, Fengyuan Zhang, **Lixin Zhan**, et al. *International Conference on Machine Learning (ICML)*, 2026.
   
