@@ -48,28 +48,28 @@ Please find my full paper list at my [**Google Scholar**](https://scholar.google
 ## 3D Computer Vision
 
 * **[ICLR 2027] Factorized Probabilistic Inference for Multimodal Few-Shot Point Cloud Segmentation**<br>
-  **Lixin Zhan**, Jiang Jie, Dong Wang, Xinpeng Zhao, Zheng Li, and Shengfeng He *International Conference on Learning Representations (ICLR)*, 2027.
+  **Lixin Zhan**, Jiang Jie, Dong Wang, Xinpeng Zhao, Zheng Li, and Shengfeng He. *International Conference on Learning Representations*, 2027.
 
 * **[ICML2026] Rh-3DGS: Robust Open-Vocabulary Scene Understanding via Riemannian Huber Distillation and Manifold-Aware Sampling**<br>
-  Xinpeng Zhao, Jiang Jie, Fengyuan Zhang, **Lixin Zhan**, et al. *International Conference on Machine Learning (ICML)*, 2026.
+  Xinpeng Zhao, Jiang Jie, Fengyuan Zhang, **Lixin Zhan**, et al. *International Conference on Machine Learning*, 2026.
   
 * **[IJCAI2026] SpecBridge: Spectral Graph Bridging for 3D-2D-Text Pre-training**<br>
-  Dong Wang , Jie Jiang, Weidong Min , **Lixin Zhan**, et al. *International Joint Conference on Artificial Intelligence (IJCAI)*, 2026.
+  Dong Wang , Jie Jiang, Weidong Min , **Lixin Zhan**, et al. *International Joint Conference on Artificial Intelligence*, 2026.
   
 * **[AAAI2026] P-SLCR: Unsupervised Point Cloud Semantic Segmentation via Prototypes Structure Learning and Consistent Reasoning**<br>
- **Lixin Zhan**, et al. *The Fortieth AAAI Conference on Artificial Intelligence (AAAI)*, 2026.
+ **Lixin Zhan**, et al. *The Fortieth AAAI Conference on Artificial Intelligence*, 2026.
 
 * **[TCSVT] BGC-Net: Bilateral Graph Convolutional Network for Weak-supervised Semantic Segmentation of Large-scale Point Clouds**<br>
-  **Lixin Zhan**, et al. *IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)*, 2025.
+  **Lixin Zhan**, et al. *IEEE Transactions on Circuits and Systems for Video Technology*, 2025.
 
 * **[TGRS] QPCR: Weakly-supervised Semantic Segmentation of Large-scale Point Cloud via Gradual Query Points Component Reasoning**<br>
- **Lixin Zhan**, et al. *IEEE Transactions on Geoscience and Remote Sensing (TGRS)*, 2024.
+ **Lixin Zhan**, et al. *IEEE Transactions on Geoscience and Remote Sensing*, 2024.
 
 * **[KBS] LFE-PointMamba: Point Cloud Learning via Local Feature Enhancement and State Space Model**<br>
-  Bowen Zhou, **Lixin Zhan**\#, et al. *Knowledge-Based Systems (KBS)*, 2025.
+  Bowen Zhou, **Lixin Zhan**\#, et al. *Knowledge-Based Systems*, 2025.
 
 * **[JAG] FA-ResNet: Feature affine residual network for large-scale point cloud segmentation**<br>
-  **Lixin Zhan**, et al. *International Journal of Applied Earth Observation and Geoinformation (JAG)*, 2023.
+  **Lixin Zhan**, et al. *International Journal of Applied Earth Observation and Geoinformation*, 2023.
 
 * **[GRSL] Semantic Segmentation of Point Cloud With Novel Neural Radiation Field Convolution**<br>
   Wei Li, **Lixin Zhan**\#, et al. *IEEE Geoscience and Remote Sensing Letters*, 2023.
